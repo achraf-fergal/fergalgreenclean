@@ -1,19 +1,47 @@
-# fergalgreenclean
+# Fergal Green & Clean
 
-React + Vite website for Fergal Green & Clean.
+A React website for Fergal Green & Clean, built to present the business online and support customer quote requests.
 
-This project provides a React setup with Vite, HMR, and Oxlint.
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=20232A)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-Animation-88CE02)
 
-Currently, two official plugins are available:
+## Project overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs/)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a business-facing frontend built with React and Vite. Its dependencies indicate a focus on responsive UI, navigation, interactive content, and motion. The repository also includes a quote-email integration configured through Brevo environment variables.
 
-## React Compiler
+## Highlights
 
-The React Compiler is not enabled because of its impact on development and build performance. To add it, see the [React Compiler installation guide](https://react.dev/learn/react-compiler/installation).
+- **Business website:** a dedicated online presence for a cleaning and green-services brand.
+- **Quote request integration:** email delivery configuration through Brevo.
+- **Interactive interface:** React Router for navigation and Swiper for carousel experiences.
+- **Motion design:** GSAP-powered animation.
+- **Modern frontend tooling:** Vite, Tailwind CSS 4, and Oxlint.
 
-## Scripts
+## Technology stack
+
+| Area | Technologies |
+| --- | --- |
+| UI | React 19 |
+| Build tooling | Vite 8 |
+| Styling | Tailwind CSS 4 |
+| Navigation | React Router 7 |
+| Motion | GSAP |
+| Carousels | Swiper |
+| Icons | Lucide React |
+| Email integration | Brevo API configuration |
+
+## Run locally
+
+Requirements: a compatible Node.js and npm installation.
+
+```bash
+npm install
+npm run dev
+```
+
+## Available scripts
 
 ```bash
 npm run dev
@@ -22,10 +50,21 @@ npm run lint
 npm run preview
 ```
 
-## Environment
+## Environment configuration
 
-The quote email API uses `BREVO_API_KEY` and `BREVO_SENDER_EMAIL` environment variables.
+The quote email integration expects these environment variables:
 
-## Oxlint
+```env
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+```
 
-For production applications, consider TypeScript with type-aware lint rules enabled. See the [Vite React TypeScript template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts).
+Use local environment files for real credentials. Never commit API keys or production secrets.
+
+## Engineering focus
+
+This project demonstrates the delivery of a business-oriented React frontend, modern CSS tooling, interactive navigation, animation, and integration with an external email service.
+
+---
+
+Built by [Achraf Fergal](https://github.com/achraf-fergal).
